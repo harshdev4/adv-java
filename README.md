@@ -1,2 +1,2 @@
 # Advance-java
-My daily class programs organised unit wise
+class programs and assigment organised unit wise
